@@ -1,0 +1,62 @@
+<html>
+    <head>
+       <title>Adavnce Js topics</title> 
+        <script>
+        let date = new Date();
+
+// console.log(date);  // This will output the current date and time in default string format
+
+// console.log("Seconds: " + date.getSeconds());      // Gets the current second (0-59)
+// console.log("Minutes: " + date.getMinutes());      // Gets the current minute (0-59)
+// console.log("Hours: " + date.getHours());          // Gets the current hour (0-23)
+// console.log("Full Year: " + date.getFullYear());   // Gets the current full year (e.g., 2025)
+// console.log("Month: " + (date.getMonth() + 1));    // Gets the current month (0-11, so adding 1 for human-friendly output)
+// console.log("Day: " + date.getDate());             // Gets the current day of the month (1-31)
+
+
+         let customDate = new Date("12/14/2025");
+         var months= ["January","February","March","April","May","June","July",
+            "August","September","October","November","December"];
+
+
+           var days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+
+            console.log(months[customDate.getMonth()]);
+            console.log(customDate.getDate());
+            console.log(customDate.getDay());
+
+
+function getDateTime(){
+            let data =document.getElementById("dateinput").value;
+            let datetime =new Date(data);
+            console.log(data);
+            console.log(datetime.getDay());
+            console.log(datetime.getFullYear());
+            console.log(datetime.getMonth());
+}
+
+function datecompare(){
+    let selectedDate =document.getElementById("dateinput").value;
+    let currentdate= new Date();
+   console.log(selectedDate());
+    // console.log(currentdate);
+
+    console.log(currentdate.getTime());
+ const diffTime=Math.abs(selectedDate- currentdate.getTime());
+    const diffDays =Math.ceil(diffTime/(1000*60*60*24));
+   console.log(diffDays + "days");
+    
+}
+                </script>
+    </head> 
+ <body>
+    <h1>JavaScript Date and Time Concepets</h1>
+ 
+<input type="date" id="dateinput">
+<button onclick="getDateTime()">getdate</button>
+<button onclick="datecompare()">Compared date</button>
+
+
+</body>   
+</html>
